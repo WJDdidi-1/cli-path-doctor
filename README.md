@@ -6,6 +6,14 @@
 Diagnose why a CLI command is missing across shells, npm installs, toolchains,
 and daemons.
 
+
+```sh
+npm install -g cli-path-doctor
+cli-path-doctor <command>
+```
+
+Requires Node.js 18 or newer. [Other ways to install](#install).
+
 A bare `command not found` gives you no clue which layer broke. `cli-path-doctor`
 resolves the command in four PATH contexts, inspects npm's global and local bin
 links, searches the user-level bin directories used by cargo, bun, volta, go and
